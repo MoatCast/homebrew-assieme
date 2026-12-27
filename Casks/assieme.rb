@@ -1,6 +1,6 @@
 cask "assieme" do
-  version "0.8.0"
-  sha256 "2ba8711fb1f42b12ae5bea98d2fb5b72f37bd4a080a0709c374d508ecb679fc0"
+  version "0.9.0"
+  sha256 "0f626acb765f1be6cc89bf10c4d0208d9f188749ca047ea24d5b40e988947491"
 
   url "https://github.com/MoatCast/Assieme/releases/download/v#{version}/Assieme-#{version}.dmg"
   name "Assieme"
